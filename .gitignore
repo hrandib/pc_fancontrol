@@ -1,4 +1,5 @@
 default/
+build/
 .idea/
 cmake-build-*/
 
